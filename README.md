@@ -182,7 +182,6 @@ Created by Naing Linn Oo as part of a data analytics portfolio.
 
 **Connect with me:**
 - GitHub: [NAING-LINNOO](https://github.com/NAING-LINNOO)
-- Portfolio: [Your Portfolio Link]
 
 ## 📝 License
 
